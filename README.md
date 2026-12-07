@@ -81,6 +81,9 @@ Logging is done using the standard [log schema](https://github.com/AllenNeuralDy
 
 Logs can then be ingested into a dashboard either in tool such as Grafana or a web app to track the status of each capsule in the pipeline. In addition, for each derived output, a file called `output` will be present in Code Ocean which will contains the standard logging output. 
 
+## Pipeline Release Version vs. Code Ocean Release Version
+When a new version of the pipeline is released, this [workflow](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/blob/main/.github/workflows/release.yml) gets triggered and will increment the version based on semantic commit conventions. In addition to this, Code Ocean has its own release version that does a strict major increment (bumps +1 each time from previous version). After processing is run, the `processing.json` `aind-data-schema` file will record the semantic version, NOT the Code Ocean version. This is done to be in line with the guidelines defined [here](https://github.com/AllenNeuralDynamics/aind-software-docs/blob/main/docs/source/policies_practices/version_pipelines.md). The Code Ocean version is only used to trigger the pipeline using the `code-ocean-api`. The pipeline release version can be found [here](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/blob/main/pipeline/nextflow.config) in the `nextflow.config`
+
 ## Related
 - **This library:** https://github.com/AllenNeuralDynamics/dynamic-foraging-processing
 - **Data contract:** https://github.com/AllenNeuralDynamics/Aind.Behavior.DynamicForaging
