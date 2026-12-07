@@ -1,3 +1,12 @@
+# [0.23.0](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/compare/v0.22.1...v0.23.0) (2026-12-07)
+
+
+### Features
+
+* use latest released metadata capsule ([e19671b](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/commit/e19671bc56c0d0ded67187134aa566fccfb13f7a))
+
+
+
 ## [0.22.1](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/compare/v0.22.0...v0.22.1) (2026-12-07)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * use latest released capsule versions ([#53](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/issues/53)) ([6ff2d9e](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/commit/6ff2d9ede9e731ec62c83d40f9a99ac1e459a1dd))
-
-
-
-# [0.19.0](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/compare/v0.18.1...v0.19.0) (2026-10-26)
-
-
-### Features
-
-* use latest released capsule versions ([#51](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/issues/51)) ([64cd4fe](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/commit/64cd4feb140f62325c46708cd5baa034654f50be))
 
 
 
