@@ -1,13 +1,13 @@
 #!/usr/bin/env nextflow
-// hash:sha256:ba6bf847eef05148be0b6a4a99b3b186aa0bc38e8a9ac41b8a64f44094633ce4
+// hash:sha256:fb32b58ef8b1b4d0765a112821369d71b6ae5c1e9ca190f0a1c10855de7238dc
 
 // capsule - dynamic-foraging-behavior-only-nwb-packaging
 process capsule_dynamic_foraging_behavior_only_nwb_packaging_2 {
 	tag 'capsule-1435739'
 	container "$REGISTRY_HOST/published/0f46e0d0-ad1d-4f0b-b97f-18d56327b18e:v23"
 
-	cpus 1
-	memory '7.5 GB'
+	cpus 2
+	memory '15 GB'
 
 	publishDir "$RESULTS_PATH", mode: 'copy', saveAs: { filename -> filename.matches("capsule/results/.*\\.nwb\\.zarr") ? new File(filename).getName() : null }
 
@@ -25,8 +25,8 @@ process capsule_dynamic_foraging_behavior_only_nwb_packaging_2 {
 	set -e
 
 	export CO_CAPSULE_ID=0f46e0d0-ad1d-4f0b-b97f-18d56327b18e
-	export CO_CPUS=1
-	export CO_MEMORY=8053063680
+	export CO_CPUS=2
+	export CO_MEMORY=16106127360
 
 	mkdir -p capsule
 	mkdir -p capsule/data && ln -s \$PWD/capsule/data /data
