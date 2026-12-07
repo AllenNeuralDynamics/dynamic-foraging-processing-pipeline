@@ -1,3 +1,12 @@
+## [0.22.1](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/compare/v0.22.0...v0.22.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* update readme and bump resources in packaging capsule ([e382808](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/commit/e382808cb8ce79c298ee6a544123b1d78cb92a3b))
+
+
+
 # [0.22.0](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/compare/v0.21.0...v0.22.0) (2026-12-01)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * use latest released capsule versions ([#51](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/issues/51)) ([64cd4fe](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/commit/64cd4feb140f62325c46708cd5baa034654f50be))
-
-
-
-## [0.18.1](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/compare/v0.18.0...v0.18.1) (2026-10-13)
-
-
-### Bug Fixes
-
-* use latest released metadata capsule ([#49](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/issues/49)) ([3be1063](https://github.com/AllenNeuralDynamics/dynamic-foraging-processing-pipeline/commit/3be1063a89cbabde2d2573afb9bb75e3a34c5fd6))
 
 
 
